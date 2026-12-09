@@ -1,0 +1,20 @@
+[
+      {
+        "id": 1,
+        "version": "1.0.0",
+        "download_url": "https://github.com/anock/cyberprint3d-updates/releases/download/v1.0.0/CyberPrint3D_v1.0.0_Setup.exe",
+        "release_notes": "Versão inicial oficial.",
+        "is_mandatory": false,
+        "target_machine_ids": "",
+        "created_at": "2026-12-09"
+      },
+      {
+        "id": 2,
+        "version": "1.0.1",
+        "download_url": "https://github.com/anock/cyberprint3d-updates/releases/download/v1.0.1/CyberPrint3D_v1.0.1_Setup.exe",
+        "release_notes": "Descreva aqui as novidades da versão 1.0.1.",
+        "is_mandatory": false,
+        "target_machine_ids": "",
+        "created_at": "2026-12-10"
+      }
+]
