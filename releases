@@ -16,5 +16,14 @@
         "is_mandatory": false,
         "target_machine_ids": "",
         "created_at": "2026-12-10"
+      },
+{
+        "id": 3,
+        "version": "1.0.2",
+        "download_url": "https://github.com/anock/cyberprint3d-updates/releases/download/v1.0.2/CyberPrint3D_v1.0.2_Setup.exe",
+        "release_notes": "Melhorias e correção de bugs.",
+        "is_mandatory": false,
+        "target_machine_ids": "",
+        "created_at": "2026-12-10"
       }
 ]
