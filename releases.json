@@ -62,5 +62,15 @@
     "target_machine_ids": "",
     "created_at": "2026-12-16",
     "sha256": "DF17908DDB3D8D5CB8ABCC1C7C6F762C49DE8D48EE8F18F33471D923F9E5CCB1"
+  },
+  {
+    "id": 8,
+    "version": "1.0.7",
+    "download_url": "https://github.com/anock/cyberprint3d-updates/releases/download/v1.0.7/CyberPrint3D_v1.0.7_Setup.exe",
+    "release_notes": "Atualização v1.0.7:\n• Correção definitiva do erro de animação '(0).(1)' na tela de Encomendas e otimização profunda de desempenho para computadores mais antigos (remoção de sombras pesadas em listas, virtualização reciclável, controle adaptativo de FPS e eliminação de consultas redundantes no SQLite).\n• Monitor Ao Vivo mais rápido ao concluir/falhar, bloqueio de baixa duplicada de filamento na mesma impressão, histórico unificado e continuidade real após pausa ou falta de energia (retoma exatamente de onde parou mesmo após reiniciar o PC).\n• Lógica de Clientes (CRM) e Encomendas totalmente integrada: vínculo por ID sem pedidos órfãos, auto-cadastro e atualização sincronizada, exclusão de cancelados dos totais, datas completas (dd/MM/aaaa) de cadastro e entrega, edição completa de encomendas e ordenação por prazo mais urgente.\n• Padronização completa de validação, limites de caracteres (MaxLength), campos obrigatórios (*) e máscaras ao vivo (Telefone, CPF/CNPJ com validação Mod-11, IPv4, inteiros e decimais) em todo o sistema.",
+    "is_mandatory": false,
+    "target_machine_ids": "",
+    "created_at": "2026-12-18",
+    "sha256": "E9A88160F09A810B6B1CE75B3268CE045B5DF8C4AB4BCF2B1DE49B681CAA8B31"
   }
 ]
