@@ -72,5 +72,15 @@
     "target_machine_ids": "",
     "created_at": "2026-12-18",
     "sha256": "E9A88160F09A810B6B1CE75B3268CE045B5DF8C4AB4BCF2B1DE49B681CAA8B31"
+  },
+  {
+    "id": 9,
+    "version": "1.0.8",
+    "download_url": "https://github.com/anock/cyberprint3d-updates/releases/download/v1.0.8/CyberPrint3D_v1.0.8_Setup.exe",
+    "release_notes": "Atualização v1.0.8:\n• Identificação automática contínua de filamento (tipo + cor perceptual CIELAB/HSV) no Monitor Ao Vivo diretamente pela impressora — com suporte completo ao Bambu Lab AMS / AMS Lite / rolo externo e Creality CFS (4 slots / RFID 0RRGGBB / 1A–1D) + Moonraker.\n• Proteção inteligente contra baixa no filamento errado: bloqueia automaticamente a baixa quando o filamento na máquina não existe no estoque (alerta SPOOL_MISMATCH), limpa cores antigas dos slots AMS/CFS ao trocar ou esvaziar e respeita seleção manual até a próxima troca física.\n• Novos chips visuais com a cor real do filamento em todos os seletores (ComboBox) de rolo na Calculadora, Impressoras 3D e Monitor Ao Vivo (incluindo Slots AMS/CFS 1–4).\n• Descoberta automática de impressoras na rede Wi-Fi/LAN (SSDP Bambu + Moonraker + Creality OS), auto-reconexão em troca de IP DHCP sem perder o Access Code (criptografia portável AES-256-GCM), telemetria completa Bambu + linha do tempo de Eventos & Trocas e suporte a rolos parciais com % exato.\n• Correção definitiva do erro de 1º build WPF (RG1000 / LoginWindow.baml).",
+    "is_mandatory": false,
+    "target_machine_ids": "",
+    "created_at": "2026-12-21",
+    "sha256": "24213D8C0B2575DE3F376E0A80025EFE82ED11D9AA7DE44F8845688391728A68"
   }
 ]
