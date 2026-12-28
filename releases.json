@@ -92,5 +92,15 @@
     "target_machine_ids": "",
     "created_at": "2026-12-23",
     "sha256": "C789F49864B8E41B327F022443E7F9B6BA11FFAAD93137DD4E24E713982B0C34"
+  },
+  {
+    "id": 11,
+    "version": "1.0.10",
+    "download_url": "https://github.com/anock/cyberprint3d-updates/releases/download/v1.0.10/CyberPrint3D_v1.0.10_Setup.exe",
+    "release_notes": "Atualização v1.0.10:\n• Desconto Automático Completo de Filamento (Conclusão + Erro / Cancelamento / Não Continuada): desconta automaticamente o filamento consumido tanto quando a impressão finaliza quanto quando ocorre erro, cancelamento, troca direta para outra peça ou encerramento via botão 'Não Continuar (Descontar)' em sessões pausadas/interrompidas.\n• Monitoramento em Segundo Plano na Bandeja do Windows + Reconciliação Offline: ao fechar a janela (X) com o modo Segundo Plano ativado, o CyberPrint 3D continua ativo na bandeja monitorando suas impressoras, descontando filamentos automaticamente e emitindo notificações do Windows. Se o PC for desligado ou o app encerrado, ao reabrir o histórico da impressora (Moonraker) é reconciliado automaticamente sem duplicidade.\n• Reconhecimento Automático de Filamento na Creality aprimorado: suporte completo para impressoras single-spool e CFS via Moonraker (box/mmu/save_variables/Spoolman), WebSocket 9999 (incluindo cores RGB numéricas), metadados 'filament_colour' e leitura rápida de cabeçalho/rodapé .gcode.\n• Seleção Manual de Filamento no Monitor Ao Vivo 100% confiável e persistente no SQLite, com selo 'MANUAL' e botão 'Voltar Auto', além de cálculo exato de gramas por densidade real de cada material (PLA, PETG, ABS, ASA, TPU, PA, PC, PLA-CF, PETG-CF) integrado ao envio Wi-Fi do Estúdio 3D.\n• Novo Separador Profissional por Cor no Estúdio 3D: modo manual 'Separar no Clique', encaixes Macho + Fêmea precisos em superfícies planas e curvas 3D, limpeza automática de micro-ruídos (ex: olhos/detalhes), bolsos Inlay automáticos e faces lisas preservando arestas e vértices.\n• Suportes Profissionais no Fatiador (Árvore Orgânica estilo Bambu Studio nascendo na mesa fora da peça sem penetrar a malha + Suporte Padrão Grade) e renderização 3D otimizada sem queda de quadros.",
+    "is_mandatory": false,
+    "target_machine_ids": "",
+    "created_at": "2026-12-28",
+    "sha256": "4B00955EE67AEB3EE6F3933CB45E7A66B36D6FA3C8F085980BD8E1AFD1E755A6"
   }
 ]
