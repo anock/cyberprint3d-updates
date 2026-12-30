@@ -132,5 +132,15 @@
     "target_machine_ids": "",
     "created_at": "2026-12-30",
     "sha256": "1C26E3FC0857D58C3A0E9FE2583D481988D66BEDE14CCA208D3C814D15B2E65E"
+  },
+  {
+    "id": 15,
+    "version": "1.0.14",
+    "download_url": "https://github.com/anock/cyberprint3d-updates/releases/download/v1.0.14/CyberPrint3D_v1.0.14_Setup.exe",
+    "release_notes": "Atualização v1.0.14:\n• Correção crítica de envio Wi-Fi entre impressoras diferentes (ex.: fatiado com perfil Creality K1C enviado para Bambu Lab A1): agora os seletores de impressora do topo e do envio Wi-Fi ficam sincronizados automaticamente.\n• Validação rígida de compatibilidade de firmware no envio (Bambu Lab vs. Klipper/Creality) com re-fatiamento automático usando a impressora de destino real antes de transmitir, evitando início frio, ausência de calibração e falha ao iniciar.\n• Correção do comando MQTT da Bambu Lab (use_ams): não envia mais use_ams=true para impressões monocor/carretel externo sem AMS acoplado.\n• Ordem de detecção de fabricante no fatiador CLI ajustada para priorizar marcas explícitas (BAMBU / CREALITY) antes de tokens curtos de modelo.",
+    "is_mandatory": false,
+    "target_machine_ids": "",
+    "created_at": "2026-12-30",
+    "sha256": "8C95463952742C4B86F45A2280C54FE21EA256E8428FE8BB621E4212E9C229F7"
   }
 ]
