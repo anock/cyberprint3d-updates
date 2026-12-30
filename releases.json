@@ -112,5 +112,25 @@
     "target_machine_ids": "",
     "created_at": "2026-12-29",
     "sha256": "7F75F8FB38E6F8808DA692782FB7AF0CEBFAEF1311E0C35B4BBCE6E80FD25B4D"
+  },
+  {
+    "id": 13,
+    "version": "1.0.12",
+    "download_url": "https://github.com/anock/cyberprint3d-updates/releases/download/v1.0.12/CyberPrint3D_v1.0.12_Setup.exe",
+    "release_notes": "Atualização v1.0.12:\n• Nova interface profissional e responsiva do Estúdio 3D: tipografia ampliada e legível em todos os painéis e HUDs, painéis laterais redimensionáveis (GridSplitter) e recolhíveis (◧ Painel / ◨ Peças), seções avançadas recolhíveis (Contorno, Refino e Encaixes), botões arredondados e barra superior/modos com quebra automática sem cortar em telas menores.\n• Experiência guiada e prevenção de erros no Estúdio 3D: banners de orientação em cada aba, tela inicial em 3 passos, ícones de ajuda (?) com valores recomendados, faixa de atalhos rápidos na barra de status, overlay interativo de Guia Rápido & Atalhos (botão ❓ Atalhos ou teclas H / ?), atalho Ctrl+Z para desfazer e correção de sobreposição de HUDs no modo Pré-visualizar.\n• Fatiador alinhado ao Bambu Studio 02.09: aplicação completa das configurações de suporte, temperaturas, ventoinha, velocidade, cor, brim, costura e ironing, com invalidação automática de cache de fatiamento obsoleto.\n• Separação por cor e geometria reforçadas: fechamento radial em junções triplas, anel de segurança 3D nas paredes, folga de inlay, proteção de faces low-poly e integração do motor booleano CSG Manifold para peças sólidas estanques.",
+    "is_mandatory": false,
+    "target_machine_ids": "",
+    "created_at": "2026-12-30",
+    "sha256": "2673BDCEC0A02E86176D815DA36452FC3F8CAE7D648BC9B182BAB001AFF7DADC"
+  },
+  {
+    "id": 14,
+    "version": "1.0.13",
+    "download_url": "https://github.com/anock/cyberprint3d-updates/releases/download/v1.0.13/CyberPrint3D_v1.0.13_Setup.exe",
+    "release_notes": "Atualização v1.0.13:\n• Cálculo exato e unificado de peso e lixo (Peça + Suporte + Brim + Purga = Total) como fonte única de verdade entre o Fatiador, G-code, Estúdio 3D, Envio Wi-Fi e Calculadora de Orçamento.\n• Fim do multiplicador fixo de suporte no fatiador nativo: o G-code agora emite tags ;TYPE: e mede o peso real das trilhas de suporte, interface, brim e linha de purga inicial (15,05 mm), com largura de linha alinhada ao Bambu Studio (0,42 mm para bico 0,4 mm).\n• Leitor streaming de ;TYPE:/;FEATURE: para fatiadores externos (Bambu Studio / OrcaSlicer / PrusaSlicer): discrimina Peça, Suporte, Brim/Skirt e Torre/Purga sem drift e sem dupla contagem.\n• Painel direito do Estúdio 3D e botão Orçar sincronizados com o total fatiado exato (zerando WastePercent/MultiColor duplicado na Calculadora e exibindo o detalhamento completo de peça e lixo).",
+    "is_mandatory": false,
+    "target_machine_ids": "",
+    "created_at": "2026-12-30",
+    "sha256": "1C26E3FC0857D58C3A0E9FE2583D481988D66BEDE14CCA208D3C814D15B2E65E"
   }
 ]
