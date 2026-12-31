@@ -162,5 +162,15 @@
     "target_machine_ids": "",
     "created_at": "2026-12-31",
     "sha256": "7F13194301FF9DDE6B7DEC1A96B64EF5E636E0CC5EB581554286E5D96E621F22"
+  },
+  {
+    "id": 18,
+    "version": "1.0.17",
+    "download_url": "https://github.com/anock/cyberprint3d-updates/releases/download/v1.0.17/CyberPrint3D_v1.0.17_Setup.exe",
+    "release_notes": "Atualização v1.0.17:\n• Novo Gerador Foto / Logo → 3D 100% Nativo em C# e Offline no Estúdio 3D (botão '🖼 Foto → 3D' na barra superior — zero Python, zero dependência externa e leve para qualquer PC):\n  - Relevo 3D (Heightmap 2.5D): transforma fotos em placas em relevo com formatos Retangular, Circular/Medalha, Retângulo Arredondado, Coração e Escudo, moldura reforçada e furo opcional para chaveiro (Manifold CSG).\n  - Litofania Plana e Litofania Curva (autoportante em arco 20°–140°): espessuras mín./máx. em mm configuráveis, borda reforçada e opção de imprimir em pé.\n  - Logo / Chaveiro 2D → 3D: extrusão suave (Marching Squares + Chaikin + RDP), suporte a PNG transparente, limiar automático Otsu ou manual, base sólida arredondada (transformada de distância), orelha com furo para argola (Manifold CSG) e opção de dividir em 2 peças (Base + Logo) para impressão multicor/M600.\n  - Cortador de Biscoito + Carimbo: lâmina afunilada afiada com aba superior de apoio e geração automática do carimbo interno quando há detalhes, unido via motor Manifold.\n  - Nova janela dedicada PhotoTo3DWindow com preview 2D lado a lado (original + máscara/mapa de altura), viewport 3D interativa ao vivo e exemplo integrado ('✨ Testar Exemplo').\n• Correção do cubo azul fantasma no Estúdio 3D: o Preview Fantasma 3D da aba CAD agora inicia desligado por padrão (CadLivePreviewEnabled = false) e é limpo automaticamente ao trocar de aba, alternar para Mover/Girar/Escalar ou entrar em Pré-visualizar camadas.",
+    "is_mandatory": false,
+    "target_machine_ids": "",
+    "created_at": "2026-12-31",
+    "sha256": "21E64E800DB20997AB1D6B6D25248DFF4768C0A3AFAA278EAA5B11BB0437BFDB"
   }
 ]
