@@ -152,5 +152,15 @@
     "target_machine_ids": "",
     "created_at": "2026-12-31",
     "sha256": "5C493B9192ABC09D046401A2880E24679F9F80E4DAE68251392B2B9CDAE62458"
+  },
+  {
+    "id": 17,
+    "version": "1.0.16",
+    "download_url": "https://github.com/anock/cyberprint3d-updates/releases/download/v1.0.16/CyberPrint3D_v1.0.16_Setup.exe",
+    "release_notes": "Atualização v1.0.16:\n• Novo Modelador CAD 3D Completo no Estúdio 3D (Aba CAD / Atalho D): criação de 14 primitivas geométricas paramétricas em medidas exatas, operações booleanas CSG via motor Manifold (União, Subtração e Interseção), Assistente de Furos ISO (M2–M8: Passante, Cego, Rebaixado e Escareado), Ocar Peça (Shell), Padrões/Matrizes, Alinhamento, Medidas Exatas, Espelhamento X/Y/Z, Paquímetro Digital, Preview Fantasma 3D, Roscas ISO Helicoide reais (M4–M20), Tampa Snap-Fit, Editor Visual de Esboço 2D, Árvore de Histórico de Features e peças mecânicas/PiP prontas (mola, dovetail, dobradiça PiP, clip de tubo e espaçador).\n• Modelagem Interativa Direta no Mouse: desenhar Caixa e Cilindro diretamente na mesa (Z=0), Esboço 2D direto na face da peça (Atalho K) com Ressalto (+), Rebaixo (−) ou Corte Passante, guias de centralização e espessura exata das 4 paredes ao vivo, Assistente de Furos interativo na face com snap central e botão de 4 Furos Simétricos nos Cantos.\n• Chanfro 45° e Filete Arredondado Interativos em Lote (Atalho B): seleção múltipla de arestas antes de aplicar (＋ Topo, ＋ Verticais, ↺ Limpar), arco circular real (8 segmentos), proteção inteligente de paredes finas via raycast, recorte em cantos côncavos, tampas de junção e booleana única Manifold com validação de volume.\n• Melhorias Visuais e de Usabilidade do Estúdio 3D: gizmo 3D de Mover/Girar/Escalar reposicionado para fora do sólido (padrão Maya/3ds Max) + Mini Gizmo fixo no canto superior direito da viewport com ajustes X/Y/Z e escala uniforme, acesso rápido a Mover/Girar/Escalar no botão direito (na peça e em área vazia), redução profissional de todos os marcadores/seletores (arestas, faces, esboço, furos, texto e contorno), novo layout em grade 2×3 de destaque para as 6 abas (Separar, Cortar, Ajustar, Fatiar, Texto, CAD) e recolhimento automático do menu lateral ao entrar no Estúdio 3D.",
+    "is_mandatory": false,
+    "target_machine_ids": "",
+    "created_at": "2026-12-31",
+    "sha256": "7F13194301FF9DDE6B7DEC1A96B64EF5E636E0CC5EB581554286E5D96E621F22"
   }
 ]
