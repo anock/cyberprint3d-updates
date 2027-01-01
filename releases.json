@@ -172,5 +172,15 @@
     "target_machine_ids": "",
     "created_at": "2026-12-31",
     "sha256": "21E64E800DB20997AB1D6B6D25248DFF4768C0A3AFAA278EAA5B11BB0437BFDB"
+  },
+  {
+    "id": 19,
+    "version": "1.0.18",
+    "download_url": "https://github.com/anock/cyberprint3d-updates/releases/download/v1.0.18/CyberPrint3D_v1.0.18_Setup.exe",
+    "release_notes": "Atualização v1.0.18:\n• Navegação 3D universal estilo Maya / 3ds Max / SolidWorks: Pan liberado em TODOS os modos (Botão do Meio, Ctrl+Botão Dir, Ctrl+Botão Meio, Alt+Botão Meio ou Shift+Botão Dir), Orbitar com Ctrl+Arrastar Esq / Alt+Arrastar Esq, Dolly Zoom com Alt+Botão Dir ou Ctrl+Shift+Esq e Zoom fino com Ctrl+Scroll.\n• Cubo 3D Interativo (ViewCube) abaixo da barra de câmeras (zero sobreposição em 1280×720): faces FRENTE, TRÁS, TOPO, BASE, DIR e ESQ, tríade XYZ colorida, clique para vista ortográfica exata e arraste para girar a câmera.\n• Projeção Ortográfica real (padrão) para Iso, Frente, Topo, Base e todas as faces do Cubo 3D, com alternância rápida 'Orto / Persp' e raycast/gizmo unificados para ambas as projeções.\n• Correção definitiva da inversão dos eixos X/Y ao mover peças (projeção exata pela matriz da câmera + interseção raio-plano no arraste livre XY) e gizmo 3D aprimorado com plano XY translúcido estilo Maya/3ds Max.\n• Seleção múltipla de peças (Ctrl+Clique, Shift+Clique, Ctrl+A e botão 'Todas'): contorno 3D simultâneo e mover/girar/escalar/duplicar/remover/pintar em lote com um único Ctrl+Z.\n• Todas as cores do estoque de filamentos carregadas automaticamente na barra inferior como círculos acetinados elegantes (com tooltip de material, SKU e gramas disponíveis). Clicar numa cor pinta imediatamente todas as peças selecionadas; Balde/Pincel ficam para detalhes, agora com modo 'Ilha inteira' em 1 clique.\n• Cotas X/Y/Z em tempo real (botão Cotas / atalho M) e ferramenta Medir 2 Pontos estilo SolidWorks (distância d, ΔX, ΔY, ΔZ).\n• Mesa de fatiamento inteligente: fatiar, pré-visualizar e enviar via Wi-Fi processam exclusivamente peças dentro da mesa, com alertas visuais (âmbar no limite de 4 mm, vermelho fora da mesa) e botão 'Organizar' rápido.\n• Remoção de botões duplicados e trava de resolução mínima da janela principal em 1280×720 para preservar o layout.",
+    "is_mandatory": false,
+    "target_machine_ids": "",
+    "created_at": "2027-01-01",
+    "sha256": "315367C0D8C55C274EE76CF84B7C0F0C2405D15ECD294D4840FDA9B18591667A"
   }
 ]
