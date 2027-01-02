@@ -182,5 +182,15 @@
     "target_machine_ids": "",
     "created_at": "2027-01-01",
     "sha256": "315367C0D8C55C274EE76CF84B7C0F0C2405D15ECD294D4840FDA9B18591667A"
+  },
+  {
+    "id": 20,
+    "version": "1.2.0",
+    "download_url": "https://github.com/anock/cyberprint3d-updates/releases/download/v1.2.0/CyberPrint3D_v1.2.0_Setup.exe",
+    "release_notes": "Atualização v1.2.0:\n• Projeto Nativo .CP3D v2 Atômico + Auto-Save & Recuperação pós-queda: preserva integralmente peças ocultas/outras bandejas, grupos (GroupId/GroupName), nomes, cores, paleta, paint_color, seleção múltipla e parâmetros de resistência; auto-save silencioso a cada 75s com banner de recuperação em 1 clique.\n• Diagnóstico Pré-Voo em Lote + Auto-Reparo 1-Clique: inspeciona todas as peças visíveis da bandeja (bordas abertas, non-manifold, degenerados e duplicados) e repara automaticamente em lote com snapshot único de Undo e preservação de grupos/cores.\n• Calibração Inteligente Peso/Tempo (Orçado vs Real) + Matriz de Purga Assimétrica: aprende fatores reais de peso, tempo e purga/troca a partir do histórico concluído no SQLite e exibe transição fotométrica Cor A → Cor B estilo Bambu Studio/OrcaSlicer (ex.: Preto→Branco >> Branco→Preto).\n• Simulação de Resistência FDM (BETA) v2: faces 100% opacas com degradê suave estilo SolidWorks, animação de flexão/ruptura acima da mesa, seleção direta por clique no 3D de apoio Fixo e Carga, e Receita Automática (paredes/infill/material) com aplicação em 1 clique para aguentar X kg no Fator de Segurança escolhido.\n• Backup Automático Agendado + Pacote de Diagnóstico (.zip): auto-backup diário SQLite (VACUUM INTO atômico) com retenção automática e pasta personalizável (Google Drive/OneDrive), além de geração em 1 clique de .zip sanitizado para suporte (ZERO vazamento de senhas, tokens, Access Codes ou seriais).\n• Inclui todas as melhorias recentes: baixa manual em parada de impressão, sincronização AMS/CFS (Bambu Lab & Creality), grupos/árvore hierárquica dinâmica, modos de seleção Maya/3ds Max (Retângulo, Círculo, Laço) e preservação exata das orientações ao fatiar (--arrange 0 --slice 0).\n• Suíte automatizada expandida para 115/115 testes com renderização determinística no modo --self-test.",
+    "is_mandatory": false,
+    "target_machine_ids": "",
+    "created_at": "2027-01-01",
+    "sha256": "DC7E4A0B8AB983B94DFF1FBF59074FCB30F1E52B2226AC9EDF18A7B36743D609"
   }
 ]
